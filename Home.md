@@ -1,4 +1,5 @@
 # Day 1
 
 Today I learned how to publish on github.
-[https://anri1324.github.io/index/](https://anri1324.github.io/index/)
+
+[homepage](https://anri1324.github.io/index/)

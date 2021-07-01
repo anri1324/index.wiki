@@ -1,0 +1,1 @@
+Today we learned mem variables, data types, arrays, if else, for loops, input, buttons, document.getElementById() and innerHtml
